@@ -3,12 +3,12 @@
   --navy-deep: #101c2c;
   --ink: #172433;
   --muted: #788493;
-  --blue: #5793d2;
-  --blue-soft: #a9c8e8;
+  --blue: #003C00;
+  --blue-soft: #003C00;
   --line: #e2e7ec;
   --paper: #ffffff;
   --soft: #f5f7f9;
-  --green: #2f8062;
+  --green: #003C00;
   --amber: #9a7734;
   --serif: "DM Serif Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
@@ -116,14 +116,14 @@ h2 { margin-bottom: 17px; font-size: clamp(34px, 4vw, 48px); line-height: 1.15; 
 .service-note { margin-top: 22px; color: #87919d; font-size: 10px; }
 .method-section { background: var(--soft); width: 100%; max-width: none; padding-left: max(4.5vw, calc((100vw - var(--content))/2)); padding-right: max(4.5vw, calc((100vw - var(--content))/2)); }
 .method-list article { display: grid; grid-template-columns: 190px 1fr; gap: 25px; padding: 33px 0; border-top: 1px solid #dce2e7; }
-.method-list article > strong { color: #d3e1ef; font-family: var(--serif); font-size: 76px; font-weight: 400; line-height: 1; }
+.method-list article > strong { color: #003C00; font-family: var(--serif); font-size: 76px; font-weight: 400; line-height: 1; }
 .method-list small { color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: 2px; }
 .method-list h3 { margin: 5px 0 8px; font-family: var(--serif); font-size: 34px; font-weight: 400; }
 .method-list p { max-width: 700px; margin-bottom: 12px; color: var(--muted); font-size: 13px; }
 .method-list b { display: inline-block; padding: 10px 13px; border-left: 2px solid var(--blue); background: white; font-size: 11px; font-weight: 500; }
 .about-section { display: grid; grid-template-columns: .85fr 1.15fr; gap: 7%; align-items: center; }
 .about-placeholder { min-height: 450px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; background: linear-gradient(145deg, #edf2f7, #f8fafc); border: 1px solid var(--line); color: var(--blue); }
-.about-placeholder span { font-family: var(--serif); font-size: 100px; color: #9ab6d1; }
+.about-placeholder span { font-family: var(--serif); font-size: 100px; color: #003C00; }
 .about-placeholder small { font-size: 9px; letter-spacing: 2px; }
 .about-copy h2 { font-size: 42px; }
 .about-copy p { color: var(--muted); font-size: 13px; line-height: 1.9; }
@@ -145,7 +145,7 @@ h2 { margin-bottom: 17px; font-size: clamp(34px, 4vw, 48px); line-height: 1.15; 
 .contact-grid label { display: block; margin-bottom: 17px; color: #4a5663; font-size: 10px; font-weight: 600; }
 .contact-grid input:not([type=checkbox]), .contact-grid select, .contact-grid textarea { display: block; width: 100%; min-height: 43px; margin-top: 7px; padding: 10px 12px; border: 1px solid #d9e0e6; border-radius: 2px; outline: 0; color: var(--ink); background: white; font-size: 12px; font-weight: 400; }
 .contact-grid textarea { resize: vertical; }
-.contact-grid input:focus, .contact-grid select:focus, .contact-grid textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px #5793d21a; }
+.contact-grid input:focus, .contact-grid select:focus, .contact-grid textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px #003c001a; }
 .contact-grid .consent { display: flex; align-items: flex-start; gap: 9px; font-weight: 400; line-height: 1.6; }
 .consent input { margin-top: 3px; accent-color: var(--navy); }
 .small-muted { color: #8893a0 !important; font-size: 10px !important; }
@@ -252,9 +252,9 @@ h2 { margin-bottom: 17px; font-size: clamp(34px, 4vw, 48px); line-height: 1.15; 
 .contact-detail { margin-top: 22px; padding-top: 17px; border-top: 1px solid var(--line); }
 .contact-detail b { font-size: 12px; }
 .contact-detail p { margin: 5px 0 0; }
-.cta-panel { width: min(var(--content), calc(100% - 9vw)); margin: 0 auto 75px; padding: 55px; background: var(--navy); color: #fff; }
-.cta-panel .section-kicker { color: #9ab8d5; }
-.cta-panel h2 { color: #fff; }
+.cta-panel { width: min(var(--content), calc(100% - 9vw)); margin: 0 auto 75px; padding: 55px; background: var(--soft); color: var(--navy); border: 1px solid var(--line); }
+.cta-panel .section-kicker { color: #003C00; }
+.cta-panel h2 { color: var(--navy); }
 .cta-panel .button { margin-top: 8px; }
 @media (max-width: 600px) {
   .page-hero { padding-top: 60px; }
