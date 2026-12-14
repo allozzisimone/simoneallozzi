@@ -4,8 +4,13 @@ Sito statico personale per presentare servizi di sviluppo commerciale, digitaliz
 
 ## File principali
 
-- `index.html`: struttura e contenuti delle sezioni.
-- `styles.css`: identità visiva responsive.
+- `index.html`: homepage.
+- `servizi.html`: servizi e quattro aree di intervento, compreso il supporto startup.
+- `metodo-di-lavoro.html`: metodo in cinque fasi.
+- `chi-sono.html`: profilo ed esperienza imprenditoriale.
+- `certificazioni.html`: percorso formativo e stato delle credenziali.
+- `contatti.html`: modulo per le richieste.
+- `styles.css`: identità visiva responsive condivisa.
 - `script.js`: menu mobile e controllo del modulo contatti.
 
 ## Pubblicazione con GitHub Pages
