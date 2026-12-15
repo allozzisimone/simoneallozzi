@@ -717,3 +717,11 @@ h2 { margin-bottom: 17px; font-family: var(--serif); font-size: clamp(36px, 4.2v
     gap: 22px;
   }
 }
+
+
+/* Remove the remaining top gap before the homepage hero on desktop. */
+@media (min-width: 981px) {
+  .hero {
+    padding-top: 0;
+  }
+}
