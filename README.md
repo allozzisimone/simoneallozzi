@@ -24,7 +24,7 @@ La versione multipagina precedente è conservata nel branch `backup-versione-com
 
 ## Da completare prima della pubblicazione definitiva
 
-- Sostituire il segnaposto fotografico nell'hero con una fotografia professionale. È il riquadro a destra del testo introduttivo.
+- Le fotografie sono state inserite: ritratto professionale nell'hero e immagine generata in ufficio nella sezione “Chi sono”. Verificare che l'immagine generata rappresenti fedelmente l'aspetto desiderato prima della pubblicazione definitiva.
 - Sostituire `INSERISCI_LA_TUA_EMAIL` nell'attributo `action` del modulo contatti con l'indirizzo destinatario corretto, oppure configurare un servizio form affidabile.
 - Eseguire un test reale del modulo da desktop e smartphone.
 - Preparare e collegare l'informativa privacy con i dati effettivi del titolare e le finalità del trattamento. Il testo attuale del consenso è un segnaposto da verificare prima della pubblicazione.
