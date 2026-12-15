@@ -537,3 +537,11 @@ h2 { margin-bottom: 17px; font-family: var(--serif); font-size: clamp(36px, 4.2v
   .faq-answer { padding: 0 20px 20px 0; }
   .faq-answer p { font-size: 13px; }
 }
+
+
+/* Keep the credentials heading more compact on desktop only. */
+@media (min-width: 981px) {
+  .credentials-section .section-heading {
+    max-width: 640px;
+  }
+}
