@@ -385,3 +385,28 @@ h2 { margin-bottom: 17px; font-family: var(--serif); font-size: clamp(36px, 4.2v
   height: 48px;
   object-fit: contain;
 }
+
+
+/* Mobile side spacing for full-bleed sections.
+   This comes after the generic .section padding so it is not reset at <=540px. */
+@media (max-width: 540px) {
+  .projects-section,
+  .contact-section {
+    width: 100%;
+    padding-left: clamp(20px, 5.5vw, 28px);
+    padding-right: clamp(20px, 5.5vw, 28px);
+  }
+
+  .projects-section .section-heading,
+  .contact-section .section-heading,
+  .contact-grid,
+  .project-grid {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .project-card,
+  .contact-form {
+    min-width: 0;
+  }
+}
