@@ -243,7 +243,7 @@ h2 { margin-bottom: 17px; font-family: var(--serif); font-size: clamp(36px, 4.2v
   width: 100%;
   max-width: none;
   padding: 65px max(5vw, calc((100vw - var(--content))/2)) 86px;
-  background: #f8faf7;
+  background: #fff;
   border-top: 1px solid var(--line);
 }
 .credentials-section .section-heading { max-width: 760px; margin-bottom: 34px; }
