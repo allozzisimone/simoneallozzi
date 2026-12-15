@@ -33,6 +33,10 @@ La versione multipagina precedente è conservata nel branch `backup-versione-com
 - Collegare i link personali di verifica e sostituire i loghi dei provider con i badge nominativi originali quando sono disponibili gli URL o i file scaricati dai rispettivi account.
 - Verificare il sito pubblicato su desktop e smartphone.
 
+## Asset grafici
+
+- Il logo Power BI è il file SVG ufficiale Microsoft, dalla raccolta Microsoft/PowerBI-Icons (licenza CC BY 4.0; rispettare le linee guida sui marchi Microsoft).
+
 ## Note sui contenuti
 
 Le tre anteprime del portfolio sono mockup concettuali dimostrativi, non case study e non risultati attribuiti a clienti specifici. La sezione certificazioni distingue le certificazioni d’esame dai badge e dagli attestati di completamento. I loghi identificano gli enti emittenti; i badge nominativi richiedono i link personali di verifica. I due badge Make mostrati sono i modelli grafici ufficiali pubblicati da Credly e non sostituiscono il link personale di verifica. Le attività legali, fiscali e professionali riservate sono demandate a professionisti abilitati.
