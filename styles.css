@@ -133,7 +133,7 @@ h2 { margin-bottom: 17px; font-family: var(--serif); font-size: clamp(36px, 4.2v
 .contact-section .section-kicker { color: #c9dec7; }
 .contact-section h2 em { color: #c9dec7; }
 .contact-section .section-intro { color: rgba(255,255,255,.76); }
-.contact-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 8%; margin-top: 42px; align-items: start; }
+.contact-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 8%; margin-top: 42px; align-items: stretch; }
 .contact-aside { display: flex; flex-direction: column; align-items: flex-start; }
 .contact-aside h3 { margin-bottom: 12px; font-family: var(--serif); font-size: 30px; font-weight: 400; }
 .contact-aside p { color: rgba(255,255,255,.72); font-size: 12px; line-height: 1.8; }
