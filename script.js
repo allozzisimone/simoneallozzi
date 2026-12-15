@@ -20,6 +20,9 @@
     });
   }
 
+  const year = document.getElementById("current-year");
+  if (year) year.textContent = String(new Date().getFullYear());
+
   const form = document.getElementById("contact-form");
   const formNote = document.getElementById("form-note");
 
@@ -29,15 +32,13 @@
       if (action.includes("INSERISCI_LA_TUA_EMAIL")) {
         event.preventDefault();
         if (formNote) {
-          formNote.textContent = "Modulo non ancora attivo: prima della pubblicazione inserisci l’indirizzo email destinatario nel campo action del modulo.";
+          formNote.textContent = "Modulo non ancora attivo: prima della pubblicazione inserisci l’indirizzo email destinatario nell’attributo action del modulo.";
           formNote.setAttribute("role", "alert");
         }
         return;
       }
 
-      if (formNote) {
-        formNote.textContent = "Invio della richiesta in corso…";
-      }
+      if (formNote) formNote.textContent = "Invio della richiesta in corso…";
     });
   }
 })();
