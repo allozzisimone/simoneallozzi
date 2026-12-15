@@ -1,17 +1,18 @@
 # Simone Allozzi — sito professionale
 
-Sito statico personale per presentare servizi di sviluppo commerciale, digitalizzazione, automazione e supporto all'avvio di nuove imprese.
+Landing page personale in italiano per presentare l'attività di consulenza a startup, aziende e professionisti.
 
-## File principali
+## Struttura attuale
 
-- `index.html`: homepage.
-- `servizi.html`: servizi e quattro aree di intervento, compreso il supporto startup.
-- `metodo-di-lavoro.html`: metodo in cinque fasi.
-- `chi-sono.html`: profilo ed esperienza imprenditoriale.
-- `certificazioni.html`: percorso formativo e stato delle credenziali.
-- `contatti.html`: modulo per le richieste.
-- `styles.css`: identità visiva responsive condivisa.
-- `script.js`: menu mobile e controllo del modulo contatti.
+- `index.html`: landing page a pagina unica con hero, servizi, portfolio dimostrativo, metodo, profilo e contatti.
+- `styles.css`: identità visiva responsive.
+- `script.js`: menu mobile, anno automatico e controllo del modulo contatti.
+- `certificazioni.html`: pagina secondaria dedicata al percorso formativo.
+- Le precedenti pagine `servizi.html`, `metodo-di-lavoro.html`, `chi-sono.html` e `contatti.html` sono conservate nel repository ma non fanno più parte della navigazione principale della nuova landing.
+
+## Backup della versione precedente
+
+La versione multipagina precedente è conservata nel branch `backup-versione-completa`.
 
 ## Pubblicazione con GitHub Pages
 
@@ -21,18 +22,17 @@ Sito statico personale per presentare servizi di sviluppo commerciale, digitaliz
 4. Salvare e attendere la pubblicazione.
 5. Collegare un dominio personalizzato solo dopo averlo acquistato e configurato.
 
-## Prima della pubblicazione definitiva
+## Da completare prima della pubblicazione definitiva
 
-- Sostituire `INSERISCI_LA_TUA_EMAIL` nell'attributo `action` del modulo contatti con un indirizzo email controllato. In alternativa, configurare un endpoint form affidabile.
+- Sostituire il segnaposto fotografico nell'hero con una fotografia professionale. È il riquadro a destra del testo introduttivo.
+- Sostituire `INSERISCI_LA_TUA_EMAIL` nell'attributo `action` del modulo contatti con l'indirizzo destinatario corretto, oppure configurare un servizio form affidabile.
 - Eseguire un test reale del modulo da desktop e smartphone.
-- Preparare e collegare Privacy Policy e Cookie Policy con i dati effettivi del titolare e gli strumenti installati.
-- Configurare il banner di gestione dei cookie solo in base ai servizi di tracciamento effettivamente utilizzati.
-- Sostituire il monogramma temporaneo nella sezione “Chi sono” con una fotografia professionale.
+- Preparare e collegare l'informativa privacy con i dati effettivi del titolare e le finalità del trattamento. Il testo attuale del consenso è un segnaposto da verificare prima della pubblicazione.
+- Configurare l'eventuale gestione cookie in base agli strumenti di tracciamento effettivamente utilizzati.
 - Verificare e documentare i dati numerici dell'esperienza imprenditoriale prima di utilizzarli in comunicazioni pubbliche: 5 attività avviate, oltre 160 collaboratori coinvolti e oltre 5.000.000 € di fatturato medio attività/anno.
-- Aggiornare gli stati dei servizi e delle certificazioni man mano che diventano effettivamente disponibili o conseguite.
+- Aggiornare la pagina certificazioni man mano che le credenziali vengono effettivamente conseguite.
+- Verificare il sito pubblicato su desktop e smartphone.
 
 ## Note sui contenuti
 
-Le certificazioni non ancora ottenute sono indicate come “In formazione”. I servizi in sviluppo o su richiesta sono contrassegnati in modo esplicito. I progetti illustrativi rappresentano esempi, non lavori dichiarati come già realizzati per clienti.
-
-Le attività legali, fiscali e professionali riservate sono demandate a professionisti abilitati.
+Le tre anteprime del portfolio sono mockup concettuali dimostrativi, non case study e non risultati attribuiti a clienti specifici. Le certificazioni non ancora ottenute sono indicate nella pagina formativa secondo il loro effettivo stato. Le attività legali, fiscali e professionali riservate sono demandate a professionisti abilitati.
